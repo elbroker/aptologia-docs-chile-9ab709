@@ -1,4 +1,4 @@
-# Estudios de vivienda: Chile — Aptología (1278 estudios)
+# Estudios de vivienda: Chile — Aptología (1279 estudios)
 
 Estudios originales con datos abiertos (CC BY 4.0) de Aptología. Cada ficha enlaza al estudio completo, con CSV y JSON descargables.
 
@@ -528,6 +528,7 @@ Estudios originales con datos abiertos (CC BY 4.0) de Aptología. Cada ficha enl
 - [Venta en Concepción (Chile) vs Vannes (Francia): Vannes (Francia) es 2,2 veces más cara en dólares (diciembre de 2026)](comparar-venta-concepcion-cl-vs-vannes-fr.md) — estudio: <https://www.aptologia.com/estudios/comparar-venta-concepcion-cl-vs-vannes-fr>
 - [Venta en Concepción (Chile) vs Versailles (Francia): Versailles (Francia) es 3,9 veces más cara en dólares (diciembre de 2026)](comparar-venta-concepcion-cl-vs-versailles-fr.md) — estudio: <https://www.aptologia.com/estudios/comparar-venta-concepcion-cl-vs-versailles-fr>
 - [Venta en Concepción (Chile) vs Vigo (España): Vigo (España) es 2,2 veces más cara en dólares (diciembre de 2026)](comparar-venta-concepcion-cl-vs-vigo-es.md) — estudio: <https://www.aptologia.com/estudios/comparar-venta-concepcion-cl-vs-vigo-es>
+- [Venta en Concepción (Chile) vs West Kelowna (Canadá): West Kelowna (Canadá) es 3,2 veces más cara en dólares (diciembre de 2026)](comparar-venta-concepcion-cl-vs-west-kelowna-ca.md) — estudio: <https://www.aptologia.com/estudios/comparar-venta-concepcion-cl-vs-west-kelowna-ca>
 - [Venta en Concepción (Chile) vs Zaragoza (España): Zaragoza (España) es 1,7 veces más cara en dólares (diciembre de 2026)](comparar-venta-concepcion-cl-vs-zaragoza-es.md) — estudio: <https://www.aptologia.com/estudios/comparar-venta-concepcion-cl-vs-zaragoza-es>
 - [Venta en Concepción (Chile) vs Évora (Portugal): Évora (Portugal) es 2,5 veces más cara en dólares (diciembre de 2026)](comparar-venta-concepcion-cl-vs-evora-pt.md) — estudio: <https://www.aptologia.com/estudios/comparar-venta-concepcion-cl-vs-evora-pt>
 - [Venta en Concón (Chile) vs Costa Esmeralda (Argentina): Concón (Chile) es 1,0 veces más cara en dólares (diciembre de 2026)](comparar-venta-concon-cl-vs-costa-esmeralda-ar.md) — estudio: <https://www.aptologia.com/estudios/comparar-venta-concon-cl-vs-costa-esmeralda-ar>
